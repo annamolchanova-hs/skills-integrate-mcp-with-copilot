@@ -35,9 +35,25 @@ main {
   justify-content: center;
 }
 
+.filters {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+}
+
 @media (min-width: 768px) {
   main {
     grid-template-columns: 2fr 1fr;
+  }
+
+  .filters {
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: end;
   }
 }
 

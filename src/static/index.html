@@ -15,6 +15,16 @@
     <main>
       <section id="activities-container">
         <h3>Available Activities</h3>
+        <div id="filters" class="filters">
+          <input type="search" id="search" placeholder="Search activities..." aria-label="Search activities" />
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="">All categories</option>
+          </select>
+          <select id="sort-by" aria-label="Sort activities">
+            <option value="name">Sort by name</option>
+            <option value="schedule">Sort by schedule</option>
+          </select>
+        </div>
         <div id="activities-list">
           <!-- Activities will be loaded here -->
           <p>Loading activities...</p>
